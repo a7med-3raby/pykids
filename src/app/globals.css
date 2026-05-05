@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-python-yellow: #FFD43B;
+  --color-python-blue: #3776AB;
+  --color-python-green: #38B654;
+  --color-python-orange: #FF7B00;
+  --color-bright-pink: #FF6EC7;
+  --color-deep-purple: #9B59B6;
+  
+  --color-playful-red: #E74C3C;
+  --color-playful-cyan: #1ABC9C;
+  --color-playful-lime: #2ECC71;
+}
+
+body {
+  @apply bg-gradient-to-br from-yellow-50 via-orange-50 to-green-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800;
+  @apply text-slate-800 dark:text-slate-100;
+  @apply transition-colors duration-300;
+}
+
+.dark body {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-200 dark:bg-slate-800;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-python-blue), var(--color-python-green));
+  @apply rounded-full;
+}
+
+.code-block {
+  @apply font-mono bg-slate-900 text-green-400 p-4 rounded-xl overflow-x-auto;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-python-blue to-python-green text-white font-bold py-4 px-8 rounded-2xl shadow-lg;
+    @apply hover:shadow-xl hover:scale-105 transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-white dark:bg-slate-800 border-2 border-python-blue text-python-blue dark:text-python-yellow font-bold py-4 px-8 rounded-2xl;
+    @apply hover:bg-python-blue hover:text-white dark:hover:bg-slate-700 transition-all duration-300;
+  }
+}
