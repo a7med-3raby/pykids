@@ -15,7 +15,7 @@ export default function Footer() {
               <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-python-yellow to-python-orange flex items-center justify-center text-2xl">
                 🐍
               </div>
-              <span className="text-2xl font-black">باي كيدز</span>
+              <span className="text-2xl font-black">pykids</span>
             </div>
             <p className="text-white/80 leading-relaxed mb-6">
               منصة تعليمية عربية تهدف لتعليم الأطفال البرمجة بلغة بايثون من خلال ألعاب تفاعلية ومغامرات ممتعة. كل درس هو مغامرة جديدة!
@@ -57,7 +57,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-white/20 text-center">
           <p className="text-white/60">
-            © {currentYear} باي كيدز - جميع الحقوق محفوظة 🎮
+            © {currentYear} pykids - جميع الحقوق محفوظة 🎮
           </p>
         </div>
       </div>

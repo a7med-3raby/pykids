@@ -33,7 +33,7 @@ export default function AboutPage() {
                 💡 من نحن
               </div>
               <h1 className="text-4xl lg:text-5xl font-black text-slate-800 dark:text-white mb-6">
-                باي كيدز
+                pykids
                 <span className="text-python-orange">؟</span>
               </h1>
               <p className="text-xl text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
@@ -62,7 +62,7 @@ export default function AboutPage() {
       <section className="py-20 bg-white dark:bg-slate-800/50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-black text-center text-slate-800 dark:text-white mb-16">
-            🎯 لماذا باي كيدز؟
+            🎯 لماذا pykids؟
           </h2>
           
           <div className="grid md:grid-cols-3 gap-8">

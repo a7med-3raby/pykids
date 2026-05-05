@@ -28,7 +28,7 @@ export default function Navbar() {
               🐍
             </div>
             <div className="flex flex-col">
-              <span className="text-xl font-black text-slate-800 dark:text-white">باي كيدز</span>
+              <span className="text-xl font-black text-slate-800 dark:text-white">pykids</span>
               <span className="text-xs text-slate-500 dark:text-slate-400">ألعاب البرمجة للأطفال</span>
             </div>
           </Link>
